@@ -392,49 +392,8 @@
         </div>
       </div>
 
-      <form action="https://formsubmit.co/fieldsofheshbon@gmail.com" method="POST">
-        <h3>Request service</h3>
-        <p>Takes about a minute. We'll reply by phone, text or email.</p>
-        <input type="hidden" name="_subject" value="New website request – Fields of Heshbon">
-        <input type="hidden" name="_template" value="table">
-        <input type="hidden" name="_next" value="https://fieldsofheshbon.com/thanks.html">
-        <label class="hp" aria-hidden="true">Leave this field empty<input type="text" name="_honey" tabindex="-1" autocomplete="off"></label>
-        <div class="row">
-          <label>Name<input name="name" required autocomplete="name"></label>
-          <label>Phone<input name="phone" type="tel" required autocomplete="tel"></label>
-        </div>
-        <div class="row">
-          <label>Email<input name="email" type="email" autocomplete="email"></label>
-          <label>Town
-            <select name="town" required>
-              <option value="">Choose…</option>
-              <option>Santa Fe</option><option>Pojoaque</option><option>Tesuque</option>
-              <option>Nambé</option><option>Eldorado</option><option>Arroyo Hondo</option><option>Other / not sure</option>
-            </select>
-          </label>
-        </div>
-        <label>Service needed
-          <select name="service" required>
-            <option value="">Choose…</option>
-            <optgroup label="Irrigation &amp; Water">
-              <option>Sprinkler repair</option><option>Drip repair</option><option>Irrigation installation</option><option>Blowout</option><option>Rainwater catchment</option>
-            </optgroup>
-            <optgroup label="Land &amp; Drainage">
-              <option>Land restoration</option><option>Erosion control / drainage</option><option>French drain</option><option>Native seeding</option>
-            </optgroup>
-            <optgroup label="Gardens &amp; Design">
-              <option>Permaculture design</option><option>Landscape design &amp; install</option><option>Garden installation</option><option>Garden maintenance</option>
-            </optgroup>
-            <optgroup label="Build &amp; Handyman">
-              <option>Garden boxes</option><option>Handyman / carpentry</option>
-            </optgroup>
-            <option>Something else</option>
-          </select>
-        </label>
-        <label>Address or cross streets<input name="address" autocomplete="street-address"></label>
-        <label>What's going on?<textarea name="message" placeholder="e.g. Zone 3 won't turn off, drip line leaking by the garden…"></textarea></label>
-        <button class="btn btn-sun" type="submit">Send request</button>
-      </form>
+      <div id="rumbo-form" data-biz="fieldsofheshbon"></div>
+      <script src="https://rumbofield.com/embed.js" async></script>
     </div>
   </section>
 </main>
