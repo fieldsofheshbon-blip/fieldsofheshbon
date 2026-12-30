@@ -188,7 +188,7 @@
         <h1>Water-wise land care for the <span>high desert.</span></h1>
         <p class="lead">Sprinkler &amp; drip repair, irrigation installs, permaculture design and land restoration, done by a local who cares where every drop goes.</p>
         <div class="cta">
-          <a class="btn btn-dark" href="#contact">Request a visit</a>
+          <a class="btn btn-dark" href="#rumbo-form">Request a visit</a>
           <a class="btn btn-ghost" href="sms:+15056998514">Text 505-699-8514</a>
         </div>
         <a class="hero-rating" href="#reviews"><span class="stars" aria-hidden="true">★★★★★</span> 5.0 on Google reviews</a>
@@ -251,7 +251,7 @@
         <a class="price-card" href="/services/sprinkler-repair/"><span>Service work &amp; repairs</span><strong>$125 first hour</strong></a>
         <a class="price-card" href="/services/irrigation-installation/"><span>Irrigation audits</span><strong>from $165</strong></a>
         <a class="price-card" href="/services/landscape-design-installation/"><span>Design work</span><strong>from $333</strong></a>
-        <a class="price-card free" href="#contact"><span>Estimates</span><strong>Free</strong></a>
+        <a class="price-card free" href="#rumbo-form"><span>Estimates</span><strong>Free</strong></a>
       </div>
     </div>
   </section>
@@ -417,5 +417,6 @@
 <script>document.getElementById('yr').textContent=new Date().getFullYear();</script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "552ff6692aec47e395c26dbd0e942e48"}'></script><!-- End Cloudflare Web Analytics -->
 <script>/* Fade-in on scroll */(function(){if(!('IntersectionObserver' in window))return;document.documentElement.classList.add('reveal-on');var els=document.querySelectorAll('main section .head, #services .card, .price-grid > *, .review-grid > *, .photo-grid figure, .why > *, .guide, .faq details');var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var t=e.target;t.classList.add('in');io.unobserve(t);setTimeout(function(){t.style.transitionDelay='';},1000);}});},{rootMargin:'0px 0px -8% 0px'});els.forEach(function(el,i){el.classList.add('rv');el.style.transitionDelay=((i%3)*80)+'ms';io.observe(el);});})();</script>
+<script>/* Links to /#contact from other pages land on the request form */(function(){if(location.hash!=='#contact')return;function go(){var f=document.getElementById('rumbo-form');if(f)f.scrollIntoView({block:'start'});}window.addEventListener('load',function(){setTimeout(go,60);});})();</script>
 </body>
 </html>
