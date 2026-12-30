@@ -447,3 +447,69 @@
     html:has(link[rel=canonical][href="https://fieldsofheshbon.com/services/land-restoration/"]) .hero.town-hero,html:has(link[rel=canonical][href="https://fieldsofheshbon.com/services/native-seeding/"]) .hero.town-hero{background-image:url(/img/hero-bradley-lava-800.jpg);background-position:center 30%}
     html:has(link[rel=canonical][href="https://fieldsofheshbon.com/santa-fe/"]) .hero.town-hero,html:has(link[rel=canonical][href="https://fieldsofheshbon.com/eldorado/"]) .hero.town-hero,html:has(link[rel=canonical][href="https://fieldsofheshbon.com/tesuque/"]) .hero.town-hero,html:has(link[rel=canonical][href="https://fieldsofheshbon.com/nambe/"]) .hero.town-hero,html:has(link[rel=canonical][href="https://fieldsofheshbon.com/pojoaque/"]) .hero.town-hero,html:has(link[rel=canonical][href="https://fieldsofheshbon.com/arroyo-hondo/"]) .hero.town-hero,html:has(link[rel=canonical][href="https://fieldsofheshbon.com/about/"]) .hero.town-hero{background-image:url(/img/hero-bradley-trail-800.jpg);background-position:center 30%}
   }
+
+  /* Finish pass Dec 30 */
+  /* 1. Phone menu (built by /site.js) */
+  .menu-btn{display:none;width:46px;height:46px;flex:none;place-items:center;border:1px solid currentColor;border-radius:50%;background:transparent;color:var(--hdr-brand,var(--leaf-d));cursor:pointer}
+  @media (max-width:900px){.menu-btn{display:grid}.nav .links{margin-left:auto}}
+  dialog.menu{position:fixed;inset:0;width:100%;height:100dvh;max-width:none;max-height:none;margin:0;border:0;padding:0 4% 24px;overflow:auto;color:#fff;background:radial-gradient(circle at 100% 0,rgba(244,238,69,.16),transparent 45%),#0f2418}
+  dialog.menu[open]{display:flex;flex-direction:column}
+  dialog.menu::backdrop{background:#0f2418}
+  html:has(dialog.menu[open]){overflow:hidden}
+  .menu-top{display:flex;align-items:center;justify-content:space-between;height:72px;flex:none}
+  .menu .brand,.menu .menu-btn{color:#fff}
+  .menu nav{display:flex;flex-direction:column;margin:auto 0;padding:16px 0}
+  .menu nav a{font-family:Sora,"Plus Jakarta Sans",sans-serif;font-weight:700;font-size:clamp(1.5rem,7.4vw,2.2rem);letter-spacing:-.02em;line-height:1.2;text-decoration:none;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.14)}
+  .menu nav a:hover,.menu nav a:focus-visible{color:var(--sun)}
+  .menu-cta{display:grid;gap:10px;flex:none}
+  .menu .btn-ghost{color:#fff}
+  @media (prefers-reduced-motion:no-preference){
+    dialog.menu[open]{animation:fh-menu .28s ease both}
+    @keyframes fh-menu{from{opacity:0;transform:translateY(-12px)}to{opacity:1;transform:none}}
+  }
+  /* 2. Bradley photo pages on phones: face on top, words below */
+  @media (max-width:700px){
+    .hero.town-hero.face-top{background-size:100% auto!important;background-position:center top!important}
+    .hero.town-hero.face-top .wrap{padding-top:76vw}
+    .hero.town-hero.face-top::before{background:linear-gradient(180deg,rgba(10,24,15,.5) 0,rgba(10,24,15,0) 110px),linear-gradient(180deg,rgba(15,36,24,0) 60vw,#0f2418 98vw)!important}
+    .hero.town-hero.face-top::after{animation:none}
+  }
+  .story-head{display:grid;grid-template-columns:auto 1fr;gap:32px;align-items:center;max-width:none}
+  @media (max-width:700px){.story-head{grid-template-columns:1fr;gap:26px}}
+  .app-steps .app-glyph{display:inline-block}
+  /* 3. Photos on the service cards and the Services page */
+  .card .card-photo{display:block;width:calc(100% + 64px);max-width:none;margin:-32px -32px 0;height:auto;aspect-ratio:16/9;object-fit:cover}
+  #services .card .icon{position:relative;margin-top:-30px;box-shadow:0 0 0 5px #fff}
+  .narrow.wide{max-width:1140px}
+  .svc-photos{grid-template-columns:repeat(6,1fr);gap:18px}
+  .svc-photos li{grid-column:span 2;border-radius:18px;overflow:hidden;transition:transform .25s ease,box-shadow .25s ease}
+  .svc-photos li:hover{transform:translateY(-4px);box-shadow:0 18px 40px -18px rgba(23,37,28,.35)}
+  .svc-photos:has(li:nth-child(4):last-child) li,.svc-photos:has(li:nth-child(2):last-child) li,.svc-photos:has(li:nth-child(5)) li:nth-child(-n+2){grid-column:span 3}
+  .svc-photos.related a{padding:0 0 20px;border-radius:0}
+  .svc-photos.related a:hover{background:#fff}
+  .svc-photos img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;margin-bottom:16px}
+  .svc-photos strong{font-family:Sora,"Plus Jakarta Sans",sans-serif;font-size:1.15rem;padding:0 20px;margin-bottom:4px}
+  .svc-photos.related li a span{display:block;padding:0 20px}
+  @media (max-width:900px){.svc-photos{grid-template-columns:1fr}.svc-photos li,.svc-photos:has(li) li:nth-child(n){grid-column:auto!important}.card .card-photo{aspect-ratio:2/1}}
+  /* 4. Request form card. Styles only this site's copy of the Rumbo form. */
+  .contact #rumbo-form{--rf-radius:14px;max-width:none;padding:36px;border:1px solid var(--line);border-top:6px solid var(--sun);border-radius:28px;box-shadow:0 30px 70px -36px rgba(23,37,28,.45)}
+  #rumbo-form h3{font-size:clamp(1.6rem,3vw,2rem);color:var(--leaf-d)}
+  #rumbo-form p{color:var(--muted)}
+  #rumbo-form>label{font-size:1rem;opacity:1;color:var(--leaf-d);margin:22px 0 8px}
+  #rumbo-form .svch{font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;opacity:1;color:var(--sky-d);margin:14px 0 8px}
+  #rumbo-form .svc{display:flex;flex-wrap:wrap;gap:8px}
+  #rumbo-form .chip,#rumbo-form .svc .chip{border:1px solid var(--line);border-radius:999px;padding:10px 15px;min-height:44px;font-size:.95rem;background:var(--bg);color:var(--ink);transition:background .15s,border-color .15s}
+  #rumbo-form .chip:hover{border-color:var(--leaf)}
+  #rumbo-form .chip.on,#rumbo-form .svc .chip.on{background:var(--leaf-d);border-color:var(--leaf-d);color:#fff}
+  #rumbo-form input,#rumbo-form textarea{margin-top:0;border-color:var(--line);background:var(--bg)}
+  #rumbo-form .btn{border-radius:999px;padding:17px;font-size:1.08rem;margin-top:20px}
+  @media (max-width:520px){.contact #rumbo-form{padding:24px 18px;border-radius:22px}}
+  #rumbo-form>label{margin:15px 0 6px}
+  #rumbo-form .svch{margin:10px 0 6px}
+  #rumbo-form .svc{gap:6px}
+  #rumbo-form .svc .chip{padding:7px 13px;font-size:.9rem;min-height:38px}
+  #rumbo-form textarea{min-height:88px}
+  @media (min-width:901px){.contact .wrap>.head{position:sticky;top:96px}}
+  /* Bradley photo fills the right half on wider screens, so there is never a hard edge */
+  @media (min-width:701px){.hero.town-hero.face-top::after{left:46%;background-size:cover;background-position:50% 30%}}
+  @media (min-width:701px){.hero.town-hero.face-top .wrap>div{max-width:min(500px,46vw)!important}}
