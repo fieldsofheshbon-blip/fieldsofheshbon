@@ -300,6 +300,8 @@
   .hero.town-hero h1{color:#fff;font-size:clamp(2.2rem,4.6vw,3.9rem);line-height:1.04;letter-spacing:-.02em}
   .hero.town-hero h1 span{color:var(--sun)}
   .hero.town-hero p.lead{color:rgba(255,255,255,.9)}
+  .hero.town-hero .byline{color:rgba(255,255,255,.75)}
+  .hero.town-hero .byline a{color:var(--sun)}
   .hero.town-hero .crumbs,.hero.town-hero .crumbs a{color:rgba(255,255,255,.75)}
   .hero.town-hero .eyebrow{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.28);backdrop-filter:blur(6px)}
   .hero.town-hero .btn-dark{background:var(--sun);color:var(--leaf-d)}
