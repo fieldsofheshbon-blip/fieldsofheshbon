@@ -25,8 +25,9 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>@media (prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}</style>
-<link rel="stylesheet" href="/styles.css?v=20261230d">
-<script src="/site.js?v=20261230d" defer></script>
+<script>addEventListener("pagereveal",function(e){try{var a=navigation.activation;if(e.viewTransition&&a.navigationType==="traverse"&&a.from&&a.entry.index<a.from.index)e.viewTransition.types.add("back")}catch(x){}})</script>
+<link rel="stylesheet" href="/styles.css?v=20261230e">
+<script src="/site.js?v=20261230e" defer></script>
 <script type="application/ld+json">
 [
  {
@@ -267,6 +268,7 @@
 <body>
 <header>
   <div class="wrap nav">
+    <a class="back-btn" href="/services/" aria-label="Back to Services"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></a>
     <a class="brand" href="/"><img src="/logo.svg" alt="" width="40" height="52">Fields of Heshbon</a>
     <nav class="links" aria-label="Main">
       <a href="/services/">Services</a>
@@ -285,7 +287,7 @@
       <span class="eyebrow">Irrigation &amp; Water</span>
       <h1>Sprinkler blowouts before the <span>hard freeze</span></h1>
       <p class="lead">Water left in irrigation lines expands when it freezes, cracking pipes, valves and backflow devices. A blowout clears the water out with compressed air so spring start-up is simple instead of a repair bill.</p>
-      <div class="cta"><a class="btn btn-dark" href="/#contact">Request a visit</a><a class="btn btn-ghost" href="sms:+15056998514">Text 505-699-8514</a></div>
+      <div class="cta"><a class="btn btn-dark" href="/request/">Request a visit</a><a class="btn btn-ghost" href="sms:+15056998514">Text 505-699-8514</a></div>
       <p class="price-note"><span>Blowouts from $125</span><span class="free">Free estimates</span></p>
     </div></div>
   </div>
@@ -317,7 +319,7 @@
   <section style="padding-top:0" id="contact"><div class="narrow">
     <div class="cta-band">
       <div><h2>Ready to get started?</h2><p>Call or text Bradley, or send a request online.</p></div>
-      <div class="cta"><a class="btn btn-sun" href="tel:+15056998514">Call 505-699-8514</a><a class="btn btn-ghost" style="color:#fff" href="/#contact">Request form</a></div>
+      <div class="cta"><a class="btn btn-sun" href="tel:+15056998514">Call 505-699-8514</a><a class="btn btn-ghost" style="color:#fff" href="/request/">Request form</a></div>
     </div>
     <div class="head" style="margin:56px 0 18px"><div class="kicker">Related</div><h2 style="font-size:1.6rem">Often paired with</h2></div>
     <ul class="svc-list related"><li><a href="/services/sprinkler-repair/"><strong>Sprinkler Repair</strong><span>Learn more →</span></a></li>
@@ -340,7 +342,7 @@
 <div class="mbar" role="navigation" aria-label="Quick links">
   <a href="/"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v8a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1z"/></svg></i>Home</a>
   <a href="/services/" aria-current="page"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5c3.4 4 5.5 6.9 5.5 10a5.5 5.5 0 0 1-11 0c0-3.1 2.100-6 5.5-10z"/></svg></i>Services</a>
-  <a href="/#contact"><i><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2.5"/><path d="M8 3v4M16 3v4M4 10h16M12 12.5v5M9.5 15h5"/></svg></i>Request</a>
+  <a href="/request/"><i><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2.5"/><path d="M8 3v4M16 3v4M4 10h16M12 12.5v5M9.5 15h5"/></svg></i>Request</a>
   <a href="sms:+15056998514"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14a1.5 1.5 0 0 1 1.5 1.5v8A1.5 1.5 0 0 1 19 16h-7l-4.500 4v-4H5a1.5 1.5 0 0 1-1.5-1.5v-8A1.5 1.5 0 0 1 5 5z"/></svg></i>Text</a>
   <a class="call" href="tel:+15056998514"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5h3l1.5 4-2 1.5a11 11 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2 2A15.5 15.5 0 0 1 4 5.5a2 2 0 0 1 2-2z"/></svg></i>Call</a>
 </div>

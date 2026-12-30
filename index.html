@@ -166,8 +166,9 @@
 ]
 </script>
 <style>@media (prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}</style>
-<link rel="stylesheet" href="/styles.css?v=20261230d">
-<script src="/site.js?v=20261230d" defer></script>
+<script>addEventListener("pagereveal",function(e){try{var a=navigation.activation;if(e.viewTransition&&a.navigationType==="traverse"&&a.from&&a.entry.index<a.from.index)e.viewTransition.types.add("back")}catch(x){}})</script>
+<link rel="stylesheet" href="/styles.css?v=20261230e">
+<script src="/site.js?v=20261230e" defer></script>
   <link rel="preload" as="image" href="/img/hero-sun-trees.jpg" imagesrcset="/img/hero-sun-trees-800.jpg 800w, /img/hero-sun-trees.jpg 1440w" imagesizes="100vw" fetchpriority="high">
 </head>
 <body>
@@ -195,7 +196,7 @@
         <h1>Water-wise land care for the <span>high desert.</span></h1>
         <p class="lead">Sprinkler &amp; drip repair, irrigation installs, permaculture design and land restoration, done by a local who cares where every drop goes.</p>
         <div class="cta">
-          <a class="btn btn-dark" href="#rumbo-form">Request a visit</a>
+          <a class="btn btn-dark" href="/request/">Request a visit</a>
           <a class="btn btn-ghost" href="sms:+15056998514">Text 505-699-8514</a>
         </div>
         <a class="hero-rating" href="#reviews"><span class="stars" aria-hidden="true">★★★★★</span> 5.0 on Google reviews</a>
@@ -219,7 +220,7 @@
         <h2>From the sprinkler valve to the whole landscape.</h2>
         <p>One call covers irrigation repairs, new installs, and the bigger work of building healthy, water-smart land. Tap any service for details and FAQs, or <a href="/services/">see all services</a>.</p>
       </div>
-      <div class="grid">
+      <div class="grid swipe">
         <article class="card c-water">
           <img class="card-photo" src="/img/card-drip-coil.jpg" alt="" width="800" height="450" loading="lazy" decoding="async">
           <div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.7s6 6.6 6 11.3a6 6 0 0 1-12 0c0-4.7 6-11.3 6-11.3z"/></svg></div>
@@ -262,7 +263,7 @@
         <a class="price-card" href="/services/sprinkler-repair/"><span>Service work &amp; repairs</span><strong>$125 first hour</strong></a>
         <a class="price-card" href="/services/irrigation-installation/"><span>Irrigation audits</span><strong>from $165</strong></a>
         <a class="price-card" href="/services/landscape-design-installation/"><span>Design work</span><strong>from $333</strong></a>
-        <a class="price-card free" href="#rumbo-form"><span>Estimates</span><strong>Free</strong></a>
+        <a class="price-card free" href="/request/"><span>Estimates</span><strong>Free</strong></a>
       </div>
     </div>
   </section>
@@ -271,7 +272,7 @@
   <section id="reviews" style="padding-top:0">
     <div class="wrap">
       <div class="head"><div class="kicker">Reviews</div><h2>What neighbors say.</h2><p>5.0 stars on Google. <a href="https://www.google.com/maps?cid=16164413020569865149" target="_blank" rel="noopener">Read all reviews</a>.</p></div>
-      <div class="review-grid">
+      <div class="review-grid swipe" aria-label="Reviews">
         <figure class="review">
           <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
           <blockquote>“One consultation with Bradley thoroughly addressed the most challenging issues of our Landscaping remodel and got my project rolling. … Bradley is a great listener and will help you bring your ideas to reality in a practical way.”</blockquote>
@@ -296,7 +297,7 @@
     <div class="wrap">
       <div class="head"><div class="kicker">Recent work</div><h2>From the field</h2>
       <p>Photos and short videos from real jobs around Santa Fe. Follow <a href="https://www.instagram.com/fieldsofheshbon" target="_blank" rel="noopener me">@fieldsofheshbon</a> for more.</p></div>
-      <div class="photo-grid"><figure class="ph"><img src="/img/work-valve-manifold-600.jpg" srcset="/img/work-valve-manifold-600.jpg 600w, /img/work-valve-manifold.jpg 1200w" sizes="(max-width:900px) 100vw, 66vw" width="1200" height="1600" alt="Irrigation valves with red wire connectors in an open valve box" loading="lazy" decoding="async"><figcaption>New sprinkler valve manifold and controller, ready to install</figcaption></figure><figure class="ph"><img src="/img/work-trench-foundation-600.jpg" srcset="/img/work-trench-foundation-600.jpg 600w, /img/work-trench-foundation.jpg 1200w" sizes="(max-width:900px) 50vw, 33vw" width="1200" height="1600" alt="Narrow trench and rocks beside a house wall" loading="lazy" decoding="async"><figcaption>Trench dug along a home's foundation for new irrigation line</figcaption></figure><figure class="ph"><img src="/img/work-trench-yard-600.jpg" srcset="/img/work-trench-yard-600.jpg 600w, /img/work-trench-yard.jpg 1200w" sizes="(max-width:900px) 50vw, 33vw" width="1200" height="1600" alt="Long irrigation trench cut through a dry yard" loading="lazy" decoding="async"><figcaption>Trench running across a yard for a new irrigation main line</figcaption></figure><figure class="ph"><img src="/img/work-pvc-tools-600.jpg" srcset="/img/work-pvc-tools-600.jpg 600w, /img/work-pvc-tools.jpg 1200w" sizes="(max-width:900px) 50vw, 33vw" width="1200" height="900" alt="Pipe cutters, wrenches and PVC fittings on a truck bed" loading="lazy" decoding="async"><figcaption>PVC fittings and pipe tools laid out on the truck for a repair</figcaption></figure><figure class="ph"><img src="/img/work-valve-boxes-600.jpg" srcset="/img/work-valve-boxes-600.jpg 600w, /img/work-valve-boxes.jpg 1200w" sizes="(max-width:900px) 50vw, 33vw" width="1200" height="1600" alt="Two green valve boxes set in the ground with manifolds inside" loading="lazy" decoding="async"><figcaption>Two sprinkler valve boxes with new valve manifolds installed</figcaption></figure><figure class="ph"><img src="/img/work-riser-600.jpg" srcset="/img/work-riser-600.jpg 600w, /img/work-riser.jpg 1200w" sizes="(max-width:900px) 50vw, 33vw" width="1200" height="1600" alt="White PVC riser standing in a freshly dug hole" loading="lazy" decoding="async"><figcaption>New irrigation supply riser being set in the ground</figcaption></figure></div>
+      <div class="photo-grid swipe" aria-label="Job photos"><figure class="ph"><img src="/img/work-valve-manifold-600.jpg" srcset="/img/work-valve-manifold-600.jpg 600w, /img/work-valve-manifold.jpg 1200w" sizes="(max-width:900px) 100vw, 66vw" width="1200" height="1600" alt="Irrigation valves with red wire connectors in an open valve box" loading="lazy" decoding="async"><figcaption>New sprinkler valve manifold and controller, ready to install</figcaption></figure><figure class="ph"><img src="/img/work-trench-foundation-600.jpg" srcset="/img/work-trench-foundation-600.jpg 600w, /img/work-trench-foundation.jpg 1200w" sizes="(max-width:900px) 50vw, 33vw" width="1200" height="1600" alt="Narrow trench and rocks beside a house wall" loading="lazy" decoding="async"><figcaption>Trench dug along a home's foundation for new irrigation line</figcaption></figure><figure class="ph"><img src="/img/work-trench-yard-600.jpg" srcset="/img/work-trench-yard-600.jpg 600w, /img/work-trench-yard.jpg 1200w" sizes="(max-width:900px) 50vw, 33vw" width="1200" height="1600" alt="Long irrigation trench cut through a dry yard" loading="lazy" decoding="async"><figcaption>Trench running across a yard for a new irrigation main line</figcaption></figure><figure class="ph"><img src="/img/work-pvc-tools-600.jpg" srcset="/img/work-pvc-tools-600.jpg 600w, /img/work-pvc-tools.jpg 1200w" sizes="(max-width:900px) 50vw, 33vw" width="1200" height="900" alt="Pipe cutters, wrenches and PVC fittings on a truck bed" loading="lazy" decoding="async"><figcaption>PVC fittings and pipe tools laid out on the truck for a repair</figcaption></figure><figure class="ph"><img src="/img/work-valve-boxes-600.jpg" srcset="/img/work-valve-boxes-600.jpg 600w, /img/work-valve-boxes.jpg 1200w" sizes="(max-width:900px) 50vw, 33vw" width="1200" height="1600" alt="Two green valve boxes set in the ground with manifolds inside" loading="lazy" decoding="async"><figcaption>Two sprinkler valve boxes with new valve manifolds installed</figcaption></figure><figure class="ph"><img src="/img/work-riser-600.jpg" srcset="/img/work-riser-600.jpg 600w, /img/work-riser.jpg 1200w" sizes="(max-width:900px) 50vw, 33vw" width="1200" height="1600" alt="White PVC riser standing in a freshly dug hole" loading="lazy" decoding="async"><figcaption>New irrigation supply riser being set in the ground</figcaption></figure></div>
       <h3 class="sub">Videos</h3>
       <div class="ig-grid">
         <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DfOb7IfIZX8/?utm_source=ig_embed" data-instgrm-version="14" style="background:#fff;border:0;border-radius:16px;margin:0;max-width:400px;min-width:280px;width:100%"><a href="https://www.instagram.com/reel/DfOb7IfIZX8/" target="_blank" rel="noopener">Watch a Fields of Heshbon irrigation job video on Instagram (video 1 of 2)</a></blockquote>
@@ -331,7 +332,7 @@
         <h2>Built for dry ground and real budgets.</h2>
         <p>In Northern New Mexico, water is everything. Every job starts there.</p>
       </div>
-      <div class="why">
+      <div class="why swipe" aria-label="How we work">
         <div><h3>Water first</h3><p>Drip, catchment and smart layouts that put water at the roots, not down the driveway.</p></div>
         <div><h3>Local &amp; direct</h3><p>Call or text and you talk to the person doing the work. No call centers, no runaround.</p></div>
         <div><h3>Done to last</h3><p>From French drains to garden boxes, the goal is work you don't have to redo next season.</p></div>
@@ -393,6 +394,7 @@
         <div class="kicker">Get in touch</div>
         <h2>Tell us what's going on.</h2>
         <p>Call, text, or send the form and Bradley will get back to you.</p>
+        <a class="btn btn-dark req-open" href="/request/">Request a visit</a>
         <div class="reach">
           <a href="tel:+15056998514"><span class="dot" style="background:var(--sun-l);color:#8A6A00"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span><span><small>Call</small><strong>505-699-8514</strong></span></a>
           <a href="sms:+15056998514"><span class="dot" style="background:var(--sky-l);color:var(--sky-d)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span><span><small>Text</small><strong>505-699-8514</strong></span></a>
@@ -405,7 +407,7 @@
       </div>
 
       <div id="rumbo-form" data-biz="fieldsofheshbon"></div>
-      <script src="https://rumbofield.com/embed.js" async></script>
+      <script>/* Computers show the form here. Phones use the /request/ page, so they skip loading it twice. */(function(){var m=matchMedia('(min-width:901px)'),d;function go(){if(d||!m.matches)return;d=1;var s=document.createElement('script');s.src='https://rumbofield.com/embed.js';s.async=true;document.body.appendChild(s);}if(!m.matches&&/^#(contact|rumbo-form)$/.test(location.hash))location.replace('/request/');go();m.addEventListener('change',go);})();</script>
     </div>
   </section>
   <section id="app" class="app-band" aria-labelledby="app-h">
@@ -455,7 +457,7 @@
 <div class="mbar" role="navigation" aria-label="Quick links">
   <a href="/" aria-current="page"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v8a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1z"/></svg></i>Home</a>
   <a href="/services/"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5c3.4 4 5.5 6.9 5.5 10a5.5 5.5 0 0 1-11 0c0-3.1 2.100-6 5.5-10z"/></svg></i>Services</a>
-  <a href="#rumbo-form"><i><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2.5"/><path d="M8 3v4M16 3v4M4 10h16M12 12.5v5M9.5 15h5"/></svg></i>Request</a>
+  <a href="/request/"><i><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2.5"/><path d="M8 3v4M16 3v4M4 10h16M12 12.5v5M9.5 15h5"/></svg></i>Request</a>
   <a href="sms:+15056998514"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14a1.5 1.5 0 0 1 1.5 1.5v8A1.5 1.5 0 0 1 19 16h-7l-4.500 4v-4H5a1.5 1.5 0 0 1-1.5-1.5v-8A1.5 1.5 0 0 1 5 5z"/></svg></i>Text</a>
   <a class="call" href="tel:+15056998514"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5h3l1.5 4-2 1.5a11 11 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2 2A15.5 15.5 0 0 1 4 5.5a2 2 0 0 1 2-2z"/></svg></i>Call</a>
 </div>

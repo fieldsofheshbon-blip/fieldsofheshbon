@@ -492,7 +492,7 @@
   .svc-photos.related li a span{display:block;padding:0 20px}
   @media (max-width:900px){.svc-photos{grid-template-columns:1fr}.svc-photos li,.svc-photos:has(li) li:nth-child(n){grid-column:auto!important}.card .card-photo{aspect-ratio:2/1}}
   /* 4. Request form card. Styles only this site's copy of the Rumbo form. */
-  .contact #rumbo-form{--rf-radius:14px;max-width:none;padding:36px;border:1px solid var(--line);border-top:6px solid var(--sun);border-radius:28px;box-shadow:0 30px 70px -36px rgba(23,37,28,.45)}
+  #rumbo-form{--rf-radius:14px;max-width:none;padding:36px;border:1px solid var(--line);border-top:6px solid var(--sun);border-radius:28px;box-shadow:0 30px 70px -36px rgba(23,37,28,.45)}
   #rumbo-form h3{font-size:clamp(1.6rem,3vw,2rem);color:var(--leaf-d)}
   #rumbo-form p{color:var(--muted)}
   #rumbo-form p.small{opacity:1}
@@ -504,7 +504,7 @@
   #rumbo-form .chip.on,#rumbo-form .svc .chip.on{background:var(--leaf-d);border-color:var(--leaf-d);color:#fff}
   #rumbo-form input,#rumbo-form textarea{margin-top:0;border-color:var(--line);background:var(--bg)}
   #rumbo-form .btn{border-radius:999px;padding:17px;font-size:1.08rem;margin-top:20px}
-  @media (max-width:520px){.contact #rumbo-form{padding:24px 18px;border-radius:22px}}
+  @media (max-width:520px){#rumbo-form{padding:24px 18px;border-radius:22px}}
   #rumbo-form>label{margin:15px 0 6px}
   #rumbo-form .svch{margin:10px 0 6px}
   #rumbo-form .svc{gap:6px}
@@ -542,3 +542,74 @@
   }
   /* Very narrow phones: contact column may shrink, long email wraps */
   @media (max-width:380px){.contact .wrap>*{min-width:0}.reach a{min-width:0}.reach strong{overflow-wrap:anywhere}}
+
+/* App-style phone screens Dec 30: Request page, back arrow, swipe rows, services list */
+  .back-btn,.svc-filter,.req-open{display:none}
+  .svc-sec[hidden]{display:none}
+  .req-top{background:radial-gradient(circle at 100% 0,rgba(244,238,69,.18),transparent 45%),var(--leaf-d);color:#fff;padding:64px 0 120px}
+  .req-top h1{font-size:clamp(2.1rem,5vw,3.4rem)}
+  .req-top h1 span{color:var(--sun)}
+  .req-top p{color:rgba(255,255,255,.86);max-width:34em;margin-top:12px}
+  .req-body{padding:0 0 88px}
+  .req-body .wrap{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:40px;align-items:start}
+  .request #rumbo-form{margin-top:-72px;position:relative;background:#fff;min-height:700px}
+  .request #rumbo-form>h3,.request #rumbo-form>h3+p{display:none}
+  .request #rumbo-form>h3+p+label{margin-top:0}
+  .req-side{padding-top:32px;display:grid;gap:12px;position:sticky;top:84px}
+  .req-side h2{font-size:1.5rem}
+  .req-side p{color:var(--muted)}
+  .req-side .btn{text-align:center;justify-content:center}
+  .btn-line{border:1.5px solid var(--leaf-d);color:var(--leaf-d);background:transparent}
+  .req-hours{font-size:.95rem}
+  @media (max-width:900px){
+    .req-top{padding:28px 0 84px}
+    .req-body{padding-bottom:40px}
+    .req-body .wrap{grid-template-columns:minmax(0,1fr);gap:8px}
+    .request #rumbo-form{margin-top:-60px}
+    .req-side{position:static}
+    .back-btn{display:grid;place-items:center;flex:none;width:44px;height:44px;margin:0 -8px 0 -10px;border-radius:50%;color:var(--hdr-brand,var(--leaf-d))}
+    .back-btn:active{background:rgba(127,140,131,.25)}
+    .nav:has(.back-btn){justify-content:flex-start}
+    .nav:has(.back-btn) .menu-btn{margin-left:auto}
+    .nav:has(.back-btn) .links{margin-left:0}
+    .contact #rumbo-form{display:none}
+    .req-open{display:flex;justify-content:center;margin:20px 0 14px}
+    main{overflow-x:clip}
+    #reviews{padding-top:56px!important}
+    .reach{gap:10px}
+    .contact .reach a{padding:12px 14px}
+    .contact .reach a:nth-child(-n+2){display:none}
+    main>section{padding-top:56px;padding-bottom:56px}
+    .swipe{display:flex!important;gap:14px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scroll-padding-inline:4vw;margin-inline:-4.35vw;padding:4px 4.35vw 14px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+    .swipe::-webkit-scrollbar{display:none}
+    .swipe>*{flex:0 0 min(80%,340px);scroll-snap-align:start;opacity:1!important;transform:none!important;margin:0}
+    #work .photo-grid.swipe figure:nth-child(n){flex-basis:min(70%,300px);aspect-ratio:3/4}
+    #work .photo-grid.swipe figure:nth-child(n) figcaption{display:block}
+  }
+  @media (max-width:700px){
+    .hero.town-hero.compact .wrap{padding-top:104px;padding-bottom:28px}
+    .hero.town-hero.compact .crumbs{display:none}
+    .hero.town-hero.compact .lead{font-size:1rem;margin-bottom:0}
+    main:has(.svc-filter)>section{padding-top:0!important}
+    .svc-filter{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;position:sticky;top:72px;z-index:20;margin:0 -5vw;padding:12px 5vw;background:var(--bg);border-bottom:1px solid var(--line)}
+    .svc-filter::-webkit-scrollbar{display:none}
+    .svc-filter button{flex:none;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:99px;background:#fff;color:var(--ink);font:inherit;font-size:.95rem;font-weight:600;cursor:pointer}
+    .svc-filter button[aria-pressed="true"]{background:var(--leaf-d);border-color:var(--leaf-d);color:#fff}
+    .svc-sec .head{margin:24px 0 6px!important}
+    .svc-sec .head h2{font-size:1.25rem!important}
+    .svc-sec .svc-photos{gap:0}
+    .svc-sec .svc-photos li{border:0;border-radius:0;background:transparent;box-shadow:none;border-bottom:1px solid var(--line);transform:none!important;animation:none}
+    .svc-sec .svc-photos li:last-child{border-bottom:0}
+    .svc-sec .svc-photos.related a{display:grid;grid-template-columns:92px minmax(0,1fr) 20px;column-gap:14px;align-items:center;padding:12px 0;background:transparent}
+    .svc-sec .svc-photos.related a::after{content:'';grid-column:3;grid-row:1/3;width:9px;height:9px;border:solid var(--muted);border-width:2px 2px 0 0;transform:rotate(45deg)}
+    .svc-sec .svc-photos img{grid-row:1/3;width:92px;height:76px;aspect-ratio:auto;border-radius:14px;margin:0}
+    .svc-sec .svc-photos strong{padding:0;margin:0;font-size:1.02rem;align-self:end;line-height:1.25}
+    .svc-sec .svc-photos.related li a span{padding:0;align-self:start;font-size:.9rem;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  }
+  @media (max-width:360px){header .brand{font-size:1rem}}
+  @media (prefers-reduced-motion:no-preference){
+    html:active-view-transition-type(back)::view-transition-old(root){animation-name:fh-back-out}
+    html:active-view-transition-type(back)::view-transition-new(root){animation-name:fh-back-in}
+  }
+  @keyframes fh-back-out{to{opacity:0;transform:translateX(24px)}}
+  @keyframes fh-back-in{from{opacity:0;transform:translateX(-44px)}}

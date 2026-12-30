@@ -30,7 +30,7 @@
   "shortcuts": [
     {
       "name": "Request a visit",
-      "url": "/#contact"
+      "url": "/request/"
     },
     {
       "name": "Services",
