@@ -162,8 +162,8 @@
  }
 ]
 </script>
-<link rel="stylesheet" href="/styles.css?v=20261230">
-<script src="/site.js?v=20261230" defer></script>
+<link rel="stylesheet" href="/styles.css?v=20261230b">
+<script src="/site.js?v=20261230b" defer></script>
   <link rel="preload" as="image" href="/img/hero-sun-trees.jpg" imagesrcset="/img/hero-sun-trees-800.jpg 800w, /img/hero-sun-trees.jpg 1440w" imagesizes="100vw" fetchpriority="high">
 </head>
 <body>
@@ -171,7 +171,7 @@
 <header>
   <div class="wrap nav">
     <a class="brand" href="#top"><img src="/logo.svg" alt="" width="40" height="52">Fields of Heshbon</a>
-    <nav class="links">
+    <nav class="links" aria-label="Main">
       <a href="/services/">Services</a>
       <a href="#areas">Service Area</a>
       <a href="#pricing">Pricing</a>
@@ -420,16 +420,16 @@
             <button type="button" role="tab" id="app-tab-ios" aria-controls="app-ios" aria-selected="true">iPhone</button>
             <button type="button" role="tab" id="app-tab-android" aria-controls="app-android" aria-selected="false">Android</button>
           </div>
-          <ol id="app-ios" role="tabpanel" aria-labelledby="app-tab-ios">
+          <div id="app-ios" role="tabpanel" aria-labelledby="app-tab-ios"><ol>
             <li>Open fieldsofheshbon.com in <strong>Safari</strong>.</li>
             <li>Tap the <strong>Share</strong> button <svg class="app-glyph" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7.5 7.5 12 3l4.5 4.5M6 11H5a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-8a1 1 0 0 0-1-1h-1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> at the bottom of the screen.</li>
             <li>Scroll down, tap <strong>Add to Home Screen</strong>, then tap <strong>Add</strong>.</li>
-          </ol>
-          <ol id="app-android" role="tabpanel" aria-labelledby="app-tab-android" hidden>
+          </ol></div>
+          <div id="app-android" role="tabpanel" aria-labelledby="app-tab-android" hidden><ol>
             <li>Open fieldsofheshbon.com in <strong>Chrome</strong>.</li>
             <li>Tap the <strong>&#8942;</strong> menu at the top right.</li>
             <li>Tap <strong>Install app</strong> (or <strong>Add to Home screen</strong>), then <strong>Install</strong>.</li>
-          </ol>
+          </ol></div>
           <button type="button" class="btn btn-sun app-install" hidden>Install the app</button>
           <p class="app-note">On a computer? In Chrome or Edge, click the install icon at the right end of the address bar.</p>
         </div>
@@ -448,7 +448,7 @@
   </div>
 </footer>
 
-<div class="mbar">
+<div class="mbar" role="navigation" aria-label="Call or text">
   <a class="btn btn-dark" href="tel:+15056998514">Call</a>
   <a class="btn btn-sun" href="sms:+15056998514">Text</a>
 </div>
