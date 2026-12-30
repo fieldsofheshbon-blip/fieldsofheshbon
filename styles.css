@@ -334,3 +334,59 @@
       html:not(.reveal-on) main > section .narrow > *{animation:fh-rise linear both;animation-timeline:view();animation-range:entry 0% entry 35%}
     }
   }
+
+  /* Ultra pass Dec 29 */
+  /* 1. See-through menu over the photo; turns solid as you scroll (browsers with scroll timelines) */
+  @property --hdr-fg{syntax:'<color>';inherits:true;initial-value:#56655B}
+  @property --hdr-brand{syntax:'<color>';inherits:true;initial-value:#1D4730}
+  @keyframes fh-hdr{
+    from{background-color:rgba(251,252,248,0);border-bottom-color:rgba(220,230,223,0);-webkit-backdrop-filter:blur(0);backdrop-filter:blur(0);--hdr-fg:rgba(255,255,255,.92);--hdr-brand:#fff}
+    to{background-color:rgba(251,252,248,.92);border-bottom-color:rgba(220,230,223,1);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);--hdr-fg:#56655B;--hdr-brand:#1D4730}
+  }
+  @supports (animation-timeline: scroll()){
+    body:has(.hero-photo, .town-hero) header{animation:fh-hdr linear both;animation-timeline:scroll(root);animation-range:0 180px}
+    body:has(.hero-photo, .town-hero) header .brand{color:var(--hdr-brand)}
+    body:has(.hero-photo, .town-hero) header nav a:not(.btn){color:var(--hdr-fg)}
+    .hero.hero-photo,.hero.town-hero{margin-top:calc(-1 * var(--hdr-h,73px))}
+    .hero.hero-photo{min-height:min(100vh,933px)}
+    .hero.hero-photo .wrap{padding-top:213px}
+    .hero.town-hero .wrap{padding-top:203px}
+    @media (max-width:700px){
+      .hero.hero-photo{min-height:100svh}
+      .hero.hero-photo .wrap{padding-top:183px}
+      .hero.town-hero .wrap{padding-top:153px}
+    }
+  }
+  @supports (animation-timeline: scroll()){
+    .hero.hero-photo::before{background:linear-gradient(180deg,rgba(10,24,15,.55) 0,rgba(10,24,15,0) 170px),linear-gradient(180deg,rgba(10,24,15,.15) 0%,rgba(10,24,15,.25) 40%,rgba(10,24,15,.82) 100%),linear-gradient(90deg,rgba(10,24,15,.55) 0%,rgba(10,24,15,0) 60%)}
+    .hero.town-hero::before{background:linear-gradient(180deg,rgba(10,24,15,.5) 0,rgba(10,24,15,0) 170px),linear-gradient(180deg,rgba(10,24,15,.35) 0%,rgba(10,24,15,.55) 45%,rgba(10,24,15,.88) 100%),linear-gradient(90deg,rgba(10,24,15,.6) 0%,rgba(10,24,15,0) 65%)}
+  }
+  /* 2. Slow zoom on the top photo */
+  .hero.hero-photo,.hero.town-hero{overflow:hidden;isolation:isolate}
+  .hero.hero-photo::after,.hero.town-hero::after{content:'';position:absolute;inset:0;background:inherit;z-index:-2;transform-origin:60% 55%;animation:fh-zoom 26s ease-in-out infinite alternate}
+  .hero.hero-photo::before,.hero.town-hero::before{z-index:-1}
+  @keyframes fh-zoom{from{transform:scale(1)}to{transform:scale(1.09)}}
+  @media (prefers-reduced-motion:reduce){.hero.hero-photo::after,.hero.town-hero::after{animation:none}}
+  /* 3. Pricing */
+  .price-card{border-radius:20px;padding:24px 22px;transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
+  .price-card:hover{transform:translateY(-4px);border-color:var(--leaf);box-shadow:0 18px 40px -20px rgba(23,37,28,.35)}
+  .price-card span{font-size:.92rem;letter-spacing:.01em}
+  .price-card strong{display:block;font-size:clamp(1.35rem,2.2vw,1.8rem);letter-spacing:-.02em;line-height:1.15;margin-top:6px;color:var(--leaf-d)}
+  .price-card.free{background:var(--sun);border-color:var(--sun)}
+  .price-card.free span,.price-card.free strong{color:var(--leaf-d)}
+  /* 4. How we work: numbered glass cards */
+  .band .why{counter-reset:why}
+  .band .why > div{counter-increment:why;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:20px;transition:transform .25s ease,background .25s ease}
+  .band .why > div:hover{transform:translateY(-4px);background:rgba(255,255,255,.1)}
+  .band .why > div::before{content:'0' counter(why);display:block;font-size:2.8rem;font-weight:800;line-height:1;letter-spacing:-.03em;margin-bottom:16px;color:transparent;-webkit-text-stroke:1.5px var(--sun)}
+  /* Service-page steps */
+  .facts.steps .fact{background:#fff;border:1px solid #dce6df;border-top:4px solid var(--leaf);border-radius:18px;transition:transform .25s ease,box-shadow .25s ease}
+  .facts.steps .fact:hover{transform:translateY(-4px);box-shadow:0 18px 40px -20px rgba(23,37,28,.35)}
+  /* 5. FAQ: clean accordion with a turning plus */
+  .faq details{background:transparent;border:0;border-bottom:1px solid #dce6df;border-radius:0;padding:20px 2px;margin:0}
+  .faq details:first-of-type{border-top:1px solid #dce6df}
+  .faq summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;font-size:1.08rem;cursor:pointer}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:'+';flex:none;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--leaf-l);color:var(--leaf-d);font-size:1.4rem;font-weight:500;line-height:1;transition:transform .25s ease,background .25s ease}
+  .faq details[open] summary::after{transform:rotate(45deg);background:var(--sun)}
+  .faq details p{margin:12px 0 0;max-width:68ch}
