@@ -31,21 +31,20 @@
   },{rootMargin:'-45% 0px -45% 0px'}).observe(f);
 })();
 
-/* Outage repair (added Dec 30, 2026): from Nov 30 to Dec 20 the homepage address forwarded to a misspelled domain, and phones that visited then may have saved that redirect. On any other page, fetch a fresh copy of the homepage once per device, which replaces the saved redirect. Safe to remove after 2027. */
+/* Outage repair (Dec 30, 2026): from Nov 30 to Dec 20 the homepage address forwarded to a misspelled domain, and phones that visited then may have saved that redirect for "/". Links to the homepage therefore go to "/?h=1", which can't have a saved redirect, and the "?h=1" is removed from the address bar on arrival. A fresh copy of "/" is also fetched once per device to replace the saved redirect. Safe to remove after 2027. */
 (function(){
-  var k='foh-home-ok';
-  try{if(localStorage.getItem(k))return;}catch(e){}
+  var home=location.pathname==='/',k='foh-home-ok2',seen=false;
+  var bare=home&&!location.search;
+  if(home&&location.search==='?h=1')history.replaceState(history.state,'','/'+location.hash);
+  try{seen=!!localStorage.getItem(k);}catch(e){}
   function ok(){try{localStorage.setItem(k,'1');}catch(e){}}
-  if(location.pathname==='/'){ok();return;}
-  if(!window.fetch)return;
-  var fix=fetch('/',{cache:'reload'}).then(function(r){if(r.ok&&!r.redirected)ok();}).catch(function(){});
-  var done=false;fix.then(function(){done=true;});
-  /* A tap on a homepage link before the repair finishes waits for it (3 seconds at most). */
+  if(bare)ok();
+  else if(!seen&&window.fetch)fetch('/',{cache:'reload'}).then(function(r){if(r.ok&&!r.redirected)ok();}).catch(function(){});
   document.addEventListener('click',function(e){
-    var a=e.target.closest&&e.target.closest('a[href^="/"]');
-    if(done||!a||a.pathname!=='/'||a.target||e.defaultPrevented||e.button||e.metaKey||e.ctrlKey||e.shiftKey)return;
+    var a=e.target.closest&&e.target.closest('a[href]');
+    if(!a||a.origin!==location.origin||a.pathname!=='/'||a.search||a.target||e.defaultPrevented||e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
+    if(home&&a.hash)return;
     e.preventDefault();
-    var go=function(){if(go.x)return;go.x=1;done=true;location.href=a.href;};
-    fix.then(go);setTimeout(go,3000);
+    location.href='/?h=1'+a.hash;
   });
 })();
