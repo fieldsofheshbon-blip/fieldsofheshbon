@@ -21,9 +21,9 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=optional" rel="stylesheet">
+<link rel="preload" as="font" type="font/woff2" href="https://fonts.gstatic.com/s/sora/v17/xMQ9uFFYT72X5wkB_18qmnndmSdSnh2BAfO5mnuyOo1lfiQwV6-x.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="https://fonts.gstatic.com/s/plusjakartasans/v12/LDIoaomQNQcsA88c7O9yZ4KMCoOg4Ko20yw.woff2" crossorigin>
 <script type="application/ld+json">
 [
  {
@@ -167,9 +167,10 @@
 </script>
 <style>@media (prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}</style>
 <script>addEventListener("pagereveal",function(e){try{var a=navigation.activation;if(e.viewTransition&&a.navigationType==="traverse"&&a.from&&a.entry.index<a.from.index)e.viewTransition.types.add("back")}catch(x){}})</script>
-<link rel="stylesheet" href="/styles.css?v=20261230e">
-<script src="/site.js?v=20261230e" defer></script>
-  <link rel="preload" as="image" href="/img/hero-sun-trees.jpg" imagesrcset="/img/hero-sun-trees-800.jpg 800w, /img/hero-sun-trees.jpg 1440w" imagesizes="100vw" fetchpriority="high">
+<link rel="stylesheet" href="/styles.css?v=20261230f">
+<script src="/site.js?v=20261230f" defer></script>
+  <link rel="preload" as="image" href="/img/hero-sun-trees-800.webp" media="(max-width:700px)" fetchpriority="high">
+  <link rel="preload" as="image" href="/img/hero-sun-trees.webp" media="(min-width:701px)" fetchpriority="high">
 </head>
 <body>
 
@@ -222,28 +223,28 @@
       </div>
       <div class="grid swipe">
         <article class="card c-water">
-          <img class="card-photo" src="/img/card-drip-coil.jpg" alt="" width="800" height="450" loading="lazy" decoding="async">
+          <img class="card-photo" src="/img/card-drip-coil.webp" srcset="/img/card-drip-coil-400.webp 400w, /img/card-drip-coil.webp 800w" sizes="(max-width:900px) 320px, 560px" alt="" width="800" height="450" loading="lazy" decoding="async">
           <div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.7s6 6.6 6 11.3a6 6 0 0 1-12 0c0-4.7 6-11.3 6-11.3z"/></svg></div>
           <h3>Irrigation &amp; Water</h3>
           <p>Leaks, broken heads, dead zones and drip lines that stopped dripping, plus new systems built right the first time.</p>
           <ul><li><a href="/services/sprinkler-repair/">Sprinkler repair</a></li><li><a href="/services/drip-irrigation-repair/">Drip repair</a></li><li><a href="/services/irrigation-installation/">Irrigation installation</a></li><li><a href="/services/sprinkler-blowouts/">Blowouts</a></li><li><a href="/services/rainwater-catchment/">Rainwater catchment</a></li></ul>
         </article>
         <article class="card c-land">
-          <img class="card-photo" src="/img/card-bradley-lava.jpg" alt="" width="800" height="450" loading="lazy" decoding="async">
+          <img class="card-photo" src="/img/card-bradley-lava.webp" srcset="/img/card-bradley-lava-400.webp 400w, /img/card-bradley-lava.webp 800w" sizes="(max-width:900px) 320px, 560px" alt="" width="800" height="450" loading="lazy" decoding="async">
           <div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20h20"/><path d="M5 20c1-4 3-7 7-7s6 3 7 7"/><path d="M12 13V4"/><path d="M12 8c-2 0-4-1.5-4-4 2 0 4 1.5 4 4z"/><path d="M12 8c2 0 4-1.5 4-4-2 0-4 1.5-4 4z"/></svg></div>
           <h3>Land &amp; Drainage</h3>
           <p>Stop washouts, move water where it belongs, and bring tired ground back to life with native plants.</p>
           <ul><li><a href="/services/land-restoration/">Land restoration</a></li><li><a href="/services/erosion-control-drainage/">Erosion control</a></li><li><a href="/services/erosion-control-drainage/">Drainage</a></li><li><a href="/services/french-drains/">French drains</a></li><li><a href="/services/native-seeding/">Native seeding</a></li></ul>
         </article>
         <article class="card c-garden">
-          <img class="card-photo" src="/img/card-planter.jpg" alt="" width="800" height="450" loading="lazy" decoding="async">
+          <img class="card-photo" src="/img/card-planter.webp" srcset="/img/card-planter-400.webp 400w, /img/card-planter.webp 800w" sizes="(max-width:900px) 320px, 560px" alt="" width="800" height="450" loading="lazy" decoding="async">
           <div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></div>
           <h3>Gardens &amp; Design</h3>
           <p>Permaculture and landscape plans that fit the land, the light and your water, then installed and cared for.</p>
           <ul><li><a href="/services/permaculture-design/">Permaculture design</a></li><li><a href="/services/landscape-design-installation/">Landscape design &amp; install</a></li><li><a href="/services/garden-installation-maintenance/">Garden installation</a></li><li><a href="/services/garden-installation-maintenance/">Garden maintenance</a></li></ul>
         </article>
         <article class="card c-build">
-          <img class="card-photo" src="/img/card-garden-boxes.jpg" alt="" width="800" height="450" loading="lazy" decoding="async">
+          <img class="card-photo" src="/img/card-garden-boxes.webp" srcset="/img/card-garden-boxes-400.webp 400w, /img/card-garden-boxes.webp 800w" sizes="(max-width:900px) 320px, 560px" alt="" width="800" height="450" loading="lazy" decoding="async">
           <div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.5-.5-.5-2.5z"/></svg></div>
           <h3>Build &amp; Handyman</h3>
           <p>Solid carpentry for the yard and around the house, including custom raised beds built to last.</p>
@@ -297,7 +298,7 @@
     <div class="wrap">
       <div class="head"><div class="kicker">Recent work</div><h2>From the field</h2>
       <p>Photos and short videos from real jobs around Santa Fe. Follow <a href="https://www.instagram.com/fieldsofheshbon" target="_blank" rel="noopener me">@fieldsofheshbon</a> for more.</p></div>
-      <div class="photo-grid swipe" aria-label="Job photos"><figure class="ph"><img src="/img/work-valve-manifold-600.jpg" srcset="/img/work-valve-manifold-600.jpg 600w, /img/work-valve-manifold.jpg 1200w" sizes="(max-width:900px) 100vw, 66vw" width="1200" height="1600" alt="Irrigation valves with red wire connectors in an open valve box" loading="lazy" decoding="async"><figcaption>New sprinkler valve manifold and controller, ready to install</figcaption></figure><figure class="ph"><img src="/img/work-trench-foundation-600.jpg" srcset="/img/work-trench-foundation-600.jpg 600w, /img/work-trench-foundation.jpg 1200w" sizes="(max-width:900px) 50vw, 33vw" width="1200" height="1600" alt="Narrow trench and rocks beside a house wall" loading="lazy" decoding="async"><figcaption>Trench dug along a home's foundation for new irrigation line</figcaption></figure><figure class="ph"><img src="/img/work-trench-yard-600.jpg" srcset="/img/work-trench-yard-600.jpg 600w, /img/work-trench-yard.jpg 1200w" sizes="(max-width:900px) 50vw, 33vw" width="1200" height="1600" alt="Long irrigation trench cut through a dry yard" loading="lazy" decoding="async"><figcaption>Trench running across a yard for a new irrigation main line</figcaption></figure><figure class="ph"><img src="/img/work-pvc-tools-600.jpg" srcset="/img/work-pvc-tools-600.jpg 600w, /img/work-pvc-tools.jpg 1200w" sizes="(max-width:900px) 50vw, 33vw" width="1200" height="900" alt="Pipe cutters, wrenches and PVC fittings on a truck bed" loading="lazy" decoding="async"><figcaption>PVC fittings and pipe tools laid out on the truck for a repair</figcaption></figure><figure class="ph"><img src="/img/work-valve-boxes-600.jpg" srcset="/img/work-valve-boxes-600.jpg 600w, /img/work-valve-boxes.jpg 1200w" sizes="(max-width:900px) 50vw, 33vw" width="1200" height="1600" alt="Two green valve boxes set in the ground with manifolds inside" loading="lazy" decoding="async"><figcaption>Two sprinkler valve boxes with new valve manifolds installed</figcaption></figure><figure class="ph"><img src="/img/work-riser-600.jpg" srcset="/img/work-riser-600.jpg 600w, /img/work-riser.jpg 1200w" sizes="(max-width:900px) 50vw, 33vw" width="1200" height="1600" alt="White PVC riser standing in a freshly dug hole" loading="lazy" decoding="async"><figcaption>New irrigation supply riser being set in the ground</figcaption></figure></div>
+      <div class="photo-grid swipe" aria-label="Job photos"><figure class="ph"><img src="/img/work-valve-manifold-600.webp" srcset="/img/work-valve-manifold-600.webp 600w, /img/work-valve-manifold-900.webp 900w" sizes="(max-width:900px) 300px, 750px" width="1200" height="1600" alt="Irrigation valves with red wire connectors in an open valve box" loading="lazy" decoding="async"><figcaption>New sprinkler valve manifold and controller, ready to install</figcaption></figure><figure class="ph"><img src="/img/work-trench-foundation-600.webp" srcset="/img/work-trench-foundation-600.webp 600w, /img/work-trench-foundation-900.webp 900w" sizes="(max-width:900px) 300px, 370px" width="1200" height="1600" alt="Narrow trench and rocks beside a house wall" loading="lazy" decoding="async"><figcaption>Trench dug along a home's foundation for new irrigation line</figcaption></figure><figure class="ph"><img src="/img/work-trench-yard-600.webp" srcset="/img/work-trench-yard-600.webp 600w, /img/work-trench-yard-900.webp 900w" sizes="(max-width:900px) 300px, 370px" width="1200" height="1600" alt="Long irrigation trench cut through a dry yard" loading="lazy" decoding="async"><figcaption>Trench running across a yard for a new irrigation main line</figcaption></figure><figure class="ph"><img src="/img/work-pvc-tools-600.webp" srcset="/img/work-pvc-tools-600.webp 600w, /img/work-pvc-tools-900.webp 900w" sizes="(max-width:900px) 300px, 370px" width="1200" height="900" alt="Pipe cutters, wrenches and PVC fittings on a truck bed" loading="lazy" decoding="async"><figcaption>PVC fittings and pipe tools laid out on the truck for a repair</figcaption></figure><figure class="ph"><img src="/img/work-valve-boxes-600.webp" srcset="/img/work-valve-boxes-600.webp 600w, /img/work-valve-boxes-900.webp 900w" sizes="(max-width:900px) 300px, 370px" width="1200" height="1600" alt="Two green valve boxes set in the ground with manifolds inside" loading="lazy" decoding="async"><figcaption>Two sprinkler valve boxes with new valve manifolds installed</figcaption></figure><figure class="ph"><img src="/img/work-riser-600.webp" srcset="/img/work-riser-600.webp 600w, /img/work-riser-900.webp 900w" sizes="(max-width:900px) 300px, 370px" width="1200" height="1600" alt="White PVC riser standing in a freshly dug hole" loading="lazy" decoding="async"><figcaption>New irrigation supply riser being set in the ground</figcaption></figure></div>
       <h3 class="sub">Videos</h3>
       <div class="ig-grid">
         <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DfOb7IfIZX8/?utm_source=ig_embed" data-instgrm-version="14" style="background:#fff;border:0;border-radius:16px;margin:0;max-width:400px;min-width:280px;width:100%"><a href="https://www.instagram.com/reel/DfOb7IfIZX8/" target="_blank" rel="noopener">Watch a Fields of Heshbon irrigation job video on Instagram (video 1 of 2)</a></blockquote>
