@@ -236,3 +236,24 @@
   /* Design pass Dec 29 */
   @media (max-width:700px){ .hero-art.badge-art{display:none} }
   .photo-grid img{aspect-ratio:1;object-fit:cover;height:auto}
+
+  /* Photo hero Dec 29 */
+  .hero.hero-photo{position:relative;min-height:min(92vh,860px);display:flex;align-items:flex-end;background:#0f2418 url(/img/hero-sun-trees.jpg) center 62%/cover no-repeat;padding:0;margin-top:0}
+  .hero.hero-photo::before{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,24,15,.15) 0%,rgba(10,24,15,.25) 40%,rgba(10,24,15,.82) 100%),linear-gradient(90deg,rgba(10,24,15,.55) 0%,rgba(10,24,15,0) 60%)}
+  .hero.hero-photo .wrap{position:relative;display:block;width:min(1140px,calc(100% - 40px));max-width:none;margin:0 auto;padding:140px 0 72px;box-sizing:border-box}
+  .hero.hero-photo .wrap>div{max-width:640px}
+  .hero.hero-photo .hero-art{display:none}
+  .hero.hero-photo h1{color:#fff;font-size:clamp(2.4rem,5vw,4.4rem);line-height:1.02;max-width:13ch;letter-spacing:-.02em}
+  .hero.hero-photo h1 span{color:var(--sun)}
+  .hero.hero-photo p.lead{color:rgba(255,255,255,.9);max-width:46ch;font-size:1.2rem}
+  .hero.hero-photo .eyebrow{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.28);backdrop-filter:blur(6px)}
+  .hero.hero-photo .btn-dark{background:var(--sun);color:var(--leaf-d)}
+  .hero.hero-photo .btn-ghost{color:#fff;border-color:rgba(255,255,255,.7);background:rgba(255,255,255,.06);backdrop-filter:blur(4px)}
+  .hero.hero-photo .hero-rating{color:#fff}
+  .hero.hero-photo .hero-rating .stars{color:var(--sun)}
+  .hero.hero-photo .chip{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.25);backdrop-filter:blur(4px)}
+  @media (max-width:700px){
+    .hero.hero-photo{min-height:100svh;background-image:url(/img/hero-sun-trees-800.jpg);background-position:center 55%}
+    .hero.hero-photo .wrap{padding-top:110px;padding-bottom:110px}
+    .hero.hero-photo .chips{display:none}
+  }
