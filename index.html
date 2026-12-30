@@ -28,7 +28,7 @@
 [
  {
   "@context": "https://schema.org",
-  "@type": "LandscapingBusiness",
+  "@type": "HomeAndConstructionBusiness",
   "name": "Fields of Heshbon",
   "url": "https://fieldsofheshbon.com/",
   "logo": "https://fieldsofheshbon.com/logo.png",
@@ -47,28 +47,31 @@
    "addressCountry": "US"
   },
   "areaServed": [
-   "Santa Fe, NM",
-   "Pojoaque, NM",
-   "Tesuque, NM",
-   "Nambé, NM",
-   "Eldorado, NM",
-   "Arroyo Hondo, NM"
+   {"@type":"Place","name":"Santa Fe, NM"},
+   {"@type":"Place","name":"Pojoaque, NM"},
+   {"@type":"Place","name":"Tesuque, NM"},
+   {"@type":"Place","name":"Nambé, NM"},
+   {"@type":"Place","name":"Eldorado, NM"},
+   {"@type":"Place","name":"Arroyo Hondo, NM"}
   ],
   "makesOffer": [
-   "Sprinkler repair",
-   "Drip irrigation repair",
-   "Irrigation installation",
-   "Sprinkler blowouts",
-   "Permaculture design",
-   "Garden installation and maintenance",
-   "Raised garden boxes",
-   "Handyman and carpentry",
-   "Land restoration",
-   "Erosion control and drainage",
-   "French drains",
-   "Rainwater catchment",
-   "Native seeding",
-   "Landscape design and installation"
+   {"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","priceCurrency":"USD","minPrice":125},"itemOffered":{"@type":"Service","name":"Sprinkler blowouts","url":"https://fieldsofheshbon.com/services/sprinkler-blowouts/"}},
+   {"@type":"Offer","priceSpecification":{"@type":"UnitPriceSpecification","priceCurrency":"USD","price":125,"unitText":"first hour"},"itemOffered":{"@type":"Service","name":"Irrigation service work and repairs","url":"https://fieldsofheshbon.com/services/sprinkler-repair/"}},
+   {"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","priceCurrency":"USD","minPrice":165},"itemOffered":{"@type":"Service","name":"Irrigation audits","url":"https://fieldsofheshbon.com/services/irrigation-installation/"}},
+   {"@type":"Offer","priceSpecification":{"@type":"PriceSpecification","priceCurrency":"USD","minPrice":333},"itemOffered":{"@type":"Service","name":"Landscape and garden design","url":"https://fieldsofheshbon.com/services/landscape-design-installation/"}},
+   {"@type":"Offer","itemOffered":{"@type":"Service","name":"Sprinkler repair","url":"https://fieldsofheshbon.com/services/sprinkler-repair/"}},
+   {"@type":"Offer","itemOffered":{"@type":"Service","name":"Drip irrigation repair","url":"https://fieldsofheshbon.com/services/drip-irrigation-repair/"}},
+   {"@type":"Offer","itemOffered":{"@type":"Service","name":"Irrigation installation","url":"https://fieldsofheshbon.com/services/irrigation-installation/"}},
+   {"@type":"Offer","itemOffered":{"@type":"Service","name":"Permaculture design","url":"https://fieldsofheshbon.com/services/permaculture-design/"}},
+   {"@type":"Offer","itemOffered":{"@type":"Service","name":"Garden installation and maintenance","url":"https://fieldsofheshbon.com/services/garden-installation-maintenance/"}},
+   {"@type":"Offer","itemOffered":{"@type":"Service","name":"Raised garden boxes","url":"https://fieldsofheshbon.com/services/garden-boxes/"}},
+   {"@type":"Offer","itemOffered":{"@type":"Service","name":"Handyman and carpentry","url":"https://fieldsofheshbon.com/services/handyman-carpentry/"}},
+   {"@type":"Offer","itemOffered":{"@type":"Service","name":"Land restoration","url":"https://fieldsofheshbon.com/services/land-restoration/"}},
+   {"@type":"Offer","itemOffered":{"@type":"Service","name":"Erosion control and drainage","url":"https://fieldsofheshbon.com/services/erosion-control-drainage/"}},
+   {"@type":"Offer","itemOffered":{"@type":"Service","name":"French drains","url":"https://fieldsofheshbon.com/services/french-drains/"}},
+   {"@type":"Offer","itemOffered":{"@type":"Service","name":"Rainwater catchment","url":"https://fieldsofheshbon.com/services/rainwater-catchment/"}},
+   {"@type":"Offer","itemOffered":{"@type":"Service","name":"Native seeding","url":"https://fieldsofheshbon.com/services/native-seeding/"}},
+   {"@type":"Offer","itemOffered":{"@type":"Service","name":"Landscape design and installation","url":"https://fieldsofheshbon.com/services/landscape-design-installation/"}}
   ],
   "@id": "https://fieldsofheshbon.com/#business",
   "image": [
