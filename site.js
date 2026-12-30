@@ -18,3 +18,15 @@
   d.addEventListener('click',function(e){if(e.target.closest('a'))d.close();});
   window.matchMedia('(min-width:901px)').addEventListener('change',function(m){if(m.matches&&d.open)d.close();});
 })();
+
+/* App-style tabs: on the homepage, Home scrolls to the top and Request lights up while the form is on screen. */
+(function(){
+  var f=document.getElementById('rumbo-form'),h=document.querySelector('.mbar a[href="/"]'),r=document.querySelector('.mbar a[href="#rumbo-form"]');
+  if(!f||!h||!r)return;
+  h.addEventListener('click',function(e){e.preventDefault();history.replaceState(null,'','/');window.scrollTo({top:0,behavior:window.matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});});
+  if(!('IntersectionObserver' in window))return;
+  new IntersectionObserver(function(es){
+    var on=es[es.length-1].isIntersecting;
+    (on?h:r).removeAttribute('aria-current');(on?r:h).setAttribute('aria-current',on?'true':'page');
+  },{rootMargin:'-45% 0px -45% 0px'}).observe(f);
+})();
