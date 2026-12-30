@@ -232,3 +232,7 @@
   .ig-more{margin-top:18px;text-align:center}
   .ig-more a{font-weight:600}
   @media (max-width:900px){ .photo-grid figcaption{font-size:.9rem;padding:8px 10px} .ig-grid > :nth-child(n+2){display:none} }
+
+  /* Design pass Dec 29 */
+  @media (max-width:700px){ .hero-art.badge-art{display:none} }
+  .photo-grid img{aspect-ratio:1;object-fit:cover;height:auto}
