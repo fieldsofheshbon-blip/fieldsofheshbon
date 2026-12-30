@@ -390,3 +390,28 @@
   .faq summary::after{content:'+';flex:none;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--leaf-l);color:var(--leaf-d);font-size:1.4rem;font-weight:500;line-height:1;transition:transform .25s ease,background .25s ease}
   .faq details[open] summary::after{transform:rotate(45deg);background:var(--sun)}
   .faq details p{margin:12px 0 0;max-width:68ch}
+
+  /* App install section Dec 29 */
+  .app-band{padding:72px 0}
+  .app-card{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center;background:var(--leaf-d);color:#fff;border-radius:28px;padding:44px;position:relative;overflow:hidden}
+  .app-card::before{content:'';position:absolute;right:-120px;top:-120px;width:340px;height:340px;border-radius:50%;background:radial-gradient(circle,rgba(244,238,69,.22),rgba(244,238,69,0) 70%)}
+  .app-intro{display:flex;gap:20px;align-items:flex-start;position:relative}
+  .app-icon{width:76px;height:76px;border-radius:20px;flex:none;box-shadow:0 10px 30px -10px rgba(0,0,0,.5)}
+  .app-card .kicker{color:var(--sun)}
+  .app-card h2{color:#fff;font-size:clamp(1.7rem,3vw,2.4rem);letter-spacing:-.02em;line-height:1.1;margin:.2em 0 .4em}
+  .app-card p{color:rgba(255,255,255,.82)}
+  .app-steps{position:relative;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:20px;padding:22px}
+  .app-tabs{display:inline-flex;background:rgba(0,0,0,.22);border-radius:999px;padding:4px;margin-bottom:14px}
+  .app-tabs button{border:0;background:transparent;color:rgba(255,255,255,.8);font:inherit;font-weight:600;padding:8px 18px;border-radius:999px;cursor:pointer}
+  .app-tabs button[aria-selected="true"]{background:var(--sun);color:var(--leaf-d)}
+  .app-steps ol{margin:0;padding-left:1.3em;display:grid;gap:10px;color:#fff}
+  .app-steps li::marker{color:var(--sun);font-weight:700}
+  .app-glyph{width:1.1em;height:1.1em;vertical-align:-.18em;color:var(--sun)}
+  .app-install{margin-top:16px}
+  .app-note{font-size:.86rem;margin:16px 0 0;color:rgba(255,255,255,.62)!important}
+  @media (max-width:860px){.app-card{grid-template-columns:1fr;padding:28px 22px;gap:24px}.app-band{padding:48px 0}}
+  @media (display-mode: standalone){.app-band{display:none}}
+
+  @media (max-width:560px){.app-intro{flex-direction:column;gap:14px}.app-icon{width:64px;height:64px;border-radius:16px}}
+  .app-band [hidden],.app-band[hidden]{display:none!important}
+  @media (max-width:860px){.app-note{display:none}}

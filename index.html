@@ -399,6 +399,38 @@
       <script src="https://rumbofield.com/embed.js" async></script>
     </div>
   </section>
+  <section id="app" class="app-band" aria-labelledby="app-h">
+    <div class="wrap">
+      <div class="app-card">
+        <div class="app-intro">
+          <img class="app-icon" src="/icon-192.png" alt="" width="76" height="76" loading="lazy">
+          <div>
+            <div class="kicker">The Fields of Heshbon app</div>
+            <h2 id="app-h">Keep us on your home screen</h2>
+            <p>Save this site to your phone and it opens like an app. One tap to request a visit, check prices or reach Bradley. Free, no app store, nothing to download.</p>
+          </div>
+        </div>
+        <div class="app-steps">
+          <div class="app-tabs" role="tablist" aria-label="Choose your phone">
+            <button type="button" role="tab" id="app-tab-ios" aria-controls="app-ios" aria-selected="true">iPhone</button>
+            <button type="button" role="tab" id="app-tab-android" aria-controls="app-android" aria-selected="false">Android</button>
+          </div>
+          <ol id="app-ios" role="tabpanel" aria-labelledby="app-tab-ios">
+            <li>Open fieldsofheshbon.com in <strong>Safari</strong>.</li>
+            <li>Tap the <strong>Share</strong> button <svg class="app-glyph" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7.5 7.5 12 3l4.5 4.5M6 11H5a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-8a1 1 0 0 0-1-1h-1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> at the bottom of the screen.</li>
+            <li>Scroll down, tap <strong>Add to Home Screen</strong>, then tap <strong>Add</strong>.</li>
+          </ol>
+          <ol id="app-android" role="tabpanel" aria-labelledby="app-tab-android" hidden>
+            <li>Open fieldsofheshbon.com in <strong>Chrome</strong>.</li>
+            <li>Tap the <strong>&#8942;</strong> menu at the top right.</li>
+            <li>Tap <strong>Install app</strong> (or <strong>Add to Home screen</strong>), then <strong>Install</strong>.</li>
+          </ol>
+          <button type="button" class="btn btn-sun app-install" hidden>Install the app</button>
+          <p class="app-note">On a computer? In Chrome or Edge, click the install icon at the right end of the address bar.</p>
+        </div>
+      </div>
+    </div>
+  </section>
 </main>
 
 <footer>
@@ -420,5 +452,6 @@
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "552ff6692aec47e395c26dbd0e942e48"}'></script><!-- End Cloudflare Web Analytics -->
 <script>/* Fade-in on scroll */(function(){if(!('IntersectionObserver' in window))return;document.documentElement.classList.add('reveal-on');var els=document.querySelectorAll('main section .head, #services .card, .price-grid > *, .review-grid > *, .photo-grid figure, .why > *, .guide, .faq details');var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var t=e.target;t.classList.add('in');io.unobserve(t);setTimeout(function(){t.style.transitionDelay='';},1000);}});},{rootMargin:'0px 0px -8% 0px'});els.forEach(function(el,i){el.classList.add('rv');el.style.transitionDelay=((i%3)*80)+'ms';io.observe(el);});})();</script>
 <script>/* Request buttons (and /#contact links from other pages) land on the Rumbo form; re-checks while photos above finish loading */(function(){function go(smooth){var f=document.getElementById('rumbo-form');if(!f)return;f.scrollIntoView({behavior:smooth?'smooth':'auto',block:'start'});var n=0;var t=setInterval(function(){n++;var top=f.getBoundingClientRect().top;if(Math.abs(top-88)>24){f.scrollIntoView({behavior:'auto',block:'start'});}if(n>=4)clearInterval(t);},700);}document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href="#rumbo-form"]');if(!a)return;e.preventDefault();history.replaceState(null,'','#rumbo-form');go(true);});if(location.hash==='#contact'||location.hash==='#rumbo-form'){window.addEventListener('load',function(){setTimeout(function(){go(false);},60);});}})();</script>
+<script>/* App install section: pick the right phone, offer one-tap install where the browser allows it */(function(){var s=document.getElementById('app');if(!s)return;if(window.matchMedia('(display-mode: standalone)').matches||navigator.standalone){s.hidden=true;return;}var tabs=s.querySelectorAll('[role=tab]');function show(os){tabs.forEach(function(t){var on=t.id==='app-tab-'+os;t.setAttribute('aria-selected',on);document.getElementById(t.getAttribute('aria-controls')).hidden=!on;});}tabs.forEach(function(t){t.addEventListener('click',function(){show(t.id.replace('app-tab-',''));});});if(/android/i.test(navigator.userAgent))show('android');var ev=null,btn=s.querySelector('.app-install');window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();ev=e;btn.hidden=false;});btn.addEventListener('click',function(){if(!ev)return;ev.prompt();ev.userChoice.finally(function(){ev=null;btn.hidden=true;});});window.addEventListener('appinstalled',function(){btn.hidden=true;});})();</script>
 </body>
 </html>
