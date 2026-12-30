@@ -295,7 +295,7 @@
   /* Sub-page match Dec 29 (service, town, guide, about pages) */
   .hero.town-hero{position:relative;background:#0f2418 url(/img/hero-sun-trees.jpg) center 60%/cover no-repeat;min-height:min(72vh,620px);display:flex;align-items:flex-end;padding:0}
   .hero.town-hero::before{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,24,15,.35) 0%,rgba(10,24,15,.55) 45%,rgba(10,24,15,.88) 100%),linear-gradient(90deg,rgba(10,24,15,.6) 0%,rgba(10,24,15,0) 65%)}
-  .hero.town-hero .wrap{position:relative;display:block;width:min(1140px,calc(100% - 40px));max-width:none;margin:0 auto;padding:130px 0 64px;box-sizing:border-box}
+  .hero.town-hero .wrap{position:relative;display:block;width:min(860px,calc(100% - 40px));max-width:none;margin:0 auto;padding:130px 0 64px;box-sizing:border-box}
   .hero.town-hero .wrap>div{max-width:720px}
   .hero.town-hero h1{color:#fff;font-size:clamp(2.2rem,4.6vw,3.9rem);line-height:1.04;letter-spacing:-.02em}
   .hero.town-hero h1 span{color:var(--sun)}
