@@ -514,3 +514,15 @@
   /* Bradley photo fills the right half on wider screens, so there is never a hard edge */
   @media (min-width:701px){.hero.town-hero.face-top::after{left:46%;background-size:cover;background-position:50% 30%}}
   @media (min-width:701px){.hero.town-hero.face-top .wrap>div{max-width:min(500px,46vw)!important}}
+
+/* Page transitions Dec 30: pages glide in, header and Call/Text bar stay put. Turned on by the @view-transition line in each page's head. Browsers without support load normally. */
+  @media (prefers-reduced-motion:no-preference){
+    body>header{view-transition-name:site-header}
+    .mbar{view-transition-name:call-bar}
+    ::view-transition{background:var(--bg)}
+    ::view-transition-old(root){animation:fh-page-out .14s ease-in both}
+    ::view-transition-new(root){animation:fh-page-in .34s cubic-bezier(.2,.75,.2,1) .05s both}
+    ::view-transition-group(site-header),::view-transition-group(call-bar){animation-duration:.25s}
+  }
+  @keyframes fh-page-out{to{opacity:0;transform:translateX(-24px)}}
+  @keyframes fh-page-in{from{opacity:0;transform:translateX(44px)}}
