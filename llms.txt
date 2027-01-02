@@ -31,10 +31,10 @@ Yelp: https://www.yelp.com/biz/fields-of-heshbon-santa-fe
 - [French Drains](https://fieldsofheshbon.com/services/french-drains/)
 - [Native Seeding](https://fieldsofheshbon.com/services/native-seeding/)
 - [Permaculture Design](https://fieldsofheshbon.com/services/permaculture-design/)
-- [Landscape Design & Installation](https://fieldsofheshbon.com/services/landscape-design-installation/)
-- [Garden Installation & Maintenance](https://fieldsofheshbon.com/services/garden-installation-maintenance/)
+- [Landscape Design & Installation](https://fieldsofheshbon.com/services/landscape-design-installation/): xeriscaping, flagstone, pavers, pathways, retaining walls
+- [Garden Installation & Maintenance](https://fieldsofheshbon.com/services/garden-installation-maintenance/): gardens, yard cleanup, lawn care, hauling
 - [Garden Boxes](https://fieldsofheshbon.com/services/garden-boxes/)
-- [Handyman & Carpentry](https://fieldsofheshbon.com/services/handyman-carpentry/)
+- [Handyman & Carpentry](https://fieldsofheshbon.com/services/handyman-carpentry/): coyote fences, gates, carpentry, repairs
 
 ## Service area
 - [Santa Fe](https://fieldsofheshbon.com/santa-fe/): Local water sources, conditions and FAQs
